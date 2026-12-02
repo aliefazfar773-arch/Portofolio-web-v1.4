@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Alief Azfar Pratama, pelajar PPLG yang tertarik pada pengembangan web dan UI/UX.">
+    <meta name="theme-color" content="#061426">
+    <title>Alief Azfar Pratama | Portofolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="cursor-glow"></div>
+    <div class="page-glow"></div>
+
+    <header class="header">
+        <a href="#home" class="logo">Alief Azfar Pratama<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-icon" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-navigation">
+            <i class="bx bx-menu"></i>
+        </button>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ubah tema">
+            <i class="bx bx-sun"></i>
+        </button>
+
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English" aria-pressed="false">EN</button>
+
+        <form class="site-search" id="site-search" role="search" aria-label="Pencarian website">
+            <label class="sr-only" for="site-search-input">Cari isi website</label>
+            <input type="search" id="site-search-input" placeholder="Cari di website..." autocomplete="off">
+            <button type="submit" aria-label="Cari"><i class="bx bx-search"></i></button>
+            <div class="search-results" id="search-results" role="listbox" aria-label="Hasil pencarian"></div>
+        </form>
+
+        <nav class="navbar" id="main-navigation" aria-label="Navigasi utama">
+            <a href="#home" class="active">Beranda</a>
+            <a href="#about">Tentang</a>
+            <a href="#education">Pendidikan</a>
+            <a href="#services">Keahlian</a>
+            <a href="#portfolio">Proyek</a>
+            <a href="#certificates">Sertifikat</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <div class="available">
+                    <span></span>
+                    Terbuka untuk peluang baru
+                </div>
+
+                <p class="eyebrow">PELAJAR PPLG · WEB DEVELOPER</p>
+                <h1>Membangun pengalaman digital yang <span>bermakna.</span></h1>
+
+                <p class="hero-description">
+                    Saya adalah siswa SMK Krian 1 jurusan Rekayasa Perangkat Lunak (RPL) yang tertarik
+                    pada pengembangan website, desain antarmuka, dan teknologi digital.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">
+                        Lihat Proyek <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        Hubungi Saya
+                    </a>
+                    <a href="CV-Alief-Azfar-Pratama.pdf" class="btn btn-outline" download>
+                        Download CV <i class="bx bx-download"></i>
+                    </a>
+                    <a href="#services" class="btn btn-outline">
+                        Lihat Keahlian <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://www.instagram.com/aliptulip_2" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="bx bxl-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@tama.setengah.mat0" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <i class="bx bxl-tiktok"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/alief-azfar-pratama-994066448" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="bx bxl-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="image-ring"></div>
+                <div class="hero-image">
+                    <img src="foto-profil.png" alt="Foto Alief Azfar Pratama" fetchpriority="high" decoding="async">
+                </div>
+                <div class="floating-card card-one">
+                    <i class="bx bx-code-alt"></i>
+                    <span>Clean Code</span>
+                </div>
+                <div class="floating-card card-two">
+                    <i class="bx bx-palette"></i>
+                    <span>Creative Design</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats section reveal">
+            <div class="stat-item">
+                <strong>03<span>+</span></strong>
+                <p>Teknologi utama</p>
+            </div>
+            <div class="stat-item">
+                <strong>05<span>+</span></strong>
+                <p>Project latihan</p>
+            </div>
+            <div class="stat-item">
+                <strong>80<span>%</span></strong>
+                <p>Semangat belajar</p>
+            </div>
+            <div class="stat-item">
+                <strong>24<span>/7</span></strong>
+                <p>Selalu berkembang</p>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="about-image reveal">
+                <img src="foto-profil.png" alt="Foto Alief Azfar Pratama" loading="lazy" decoding="async">
+                <div class="experience-badge">
+                    <i class="bx bx-user"></i>
+                    <span>Pelajar<br><b>Developer</b></span>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+                <p class="eyebrow">TENTANG SAYA</p>
+                <h2>Mengenal saya <span>lebih dekat.</span></h2>
+
+                <p>
+                    Saya adalah pelajar yang memiliki minat dalam bidang teknologi,
+                    pemrograman, desain website, dan UI/UX.
+                </p>
+
+                <div class="profile-philosophy">
+                    <article class="profile-block">
+                        <div class="profile-block-heading">
+                            <i class="bx bx-user-circle"></i>
+                            <h3>Personal Profile</h3>
+                        </div>
+                        <p>
+                            Saya adalah siswa Teknik Perangkat Lunak yang sedang membangun perjalanan
+                            di dunia teknologi digital. Saya tertarik pada proses mengubah ide menjadi
+                            website yang rapi, mudah digunakan, dan memiliki tujuan yang jelas. Bagi saya,
+                            pengembangan website bukan hanya tentang menulis kode, tetapi juga tentang
+                            memahami kebutuhan pengguna, menyusun solusi, dan menyajikan pengalaman yang
+                            terasa nyaman di setiap perangkat.
+                        </p>
+                        <p>
+                            Saya senang mempelajari hal baru melalui praktik langsung, mulai dari membuat
+                            tampilan antarmuka, menyusun struktur halaman, mengatur responsivitas, hingga
+                            memperbaiki detail kecil yang membuat sebuah produk terasa lebih profesional.
+                            Saya juga terbuka terhadap masukan dan terbiasa mengevaluasi kembali pekerjaan
+                            agar hasilnya terus berkembang.
+                        </p>
+                    </article>
+
+                    <article class="profile-block philosophy-block">
+                        <div class="profile-block-heading">
+                            <i class="bx bx-bulb"></i>
+                            <h3>Philosophy</h3>
+                        </div>
+                        <p>
+                            Saya percaya bahwa kemampuan yang baik dibangun dari rasa ingin tahu,
+                            konsistensi, dan kemauan untuk terus mencoba. Setiap kesalahan adalah bagian
+                            dari proses belajar, selama saya mau memahami penyebabnya dan memperbaikinya
+                            dengan lebih baik pada kesempatan berikutnya.
+                        </p>
+                        <p>
+                            Dalam mengerjakan sebuah project, saya berusaha menjaga keseimbangan antara
+                            fungsi, tampilan, dan pengalaman pengguna. Saya ingin menghasilkan karya yang
+                            tidak hanya terlihat menarik, tetapi juga terstruktur, responsif, mudah dirawat,
+                            dan benar-benar membantu orang yang menggunakannya.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="identity-list">
+                    <div class="identity-item">
+                        <i class="bx bx-user"></i>
+                        <div>
+                            <span>Nama Lengkap</span>
+                            <strong>Alief Azfar Pratama</strong>
+                        </div>
+                    </div>
+
+                    <div class="identity-item">
+                        <i class="bx bx-calendar"></i>
+                        <div>
+                            <span>Status</span>
+                            <strong>Pelajar</strong>
+                        </div>
+                    </div>
+
+                    <div class="identity-item">
+                        <i class="bx bx-school"></i>
+                        <div>
+                            <span>Sekolah</span>
+                            <strong>SMK Krian 1</strong>
+                        </div>
+                    </div>
+
+                    <div class="identity-item">
+                        <i class="bx bx-book-open"></i>
+                        <div>
+                            <span>Jurusan</span>
+                            <strong>Teknik Perangkat Lunak</strong>
+                        </div>
+                    </div>
+
+                    <div class="identity-item">
+                        <i class="bx bx-map"></i>
+                        <div>
+                            <span>Domisili</span>
+                            <strong>Sidoarjo, Jawa Timur</strong>
+                        </div>
+                    </div>
+
+                    <div class="identity-item">
+                        <i class="bx bx-code-alt"></i>
+                        <div>
+                            <span>Keahlian</span>
+                            <strong>HTML, CSS, JavaScript</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills">
+                    <h3>Skills &amp; Technical Competencies</h3>
+
+                    <div class="skill">
+                        <div><b>HTML &amp; CSS</b><span>55%</span></div>
+                        <div class="progress"><span style="width: 55%"></span></div>
+                    </div>
+
+                    <div class="skill">
+                        <div><b>JavaScript</b><span>50%</span></div>
+                        <div class="progress"><span style="width: 50%"></span></div>
+                    </div>
+
+                    <div class="skill">
+                        <div><b>Python</b><span>45%</span></div>
+                        <div class="progress"><span style="width: 45%"></span></div>
+                    </div>
+
+                    <div class="skill">
+                        <div><b>UI/UX Design</b><span>50%</span></div>
+                        <div class="progress"><span style="width: 50%"></span></div>
+                    </div>
+
+                    <div class="tools">
+                        <h3>Tools</h3>
+                        <div class="tools-list">
+                            <span><i class="bx bx-code-alt"></i>VS Code</span>
+                            <span><i class="bx bxl-git"></i>Git &amp; GitLab</span>
+                            <span><i class="bx bxl-figma"></i>Figma</span>
+                            <span><i class="bx bx-wrench"></i>Chrome DevTools</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#contact" class="text-link">
+                    Mari bekerja sama <i class="bx bx-right-arrow-alt"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="education section" id="education">
+            <div class="section-heading reveal">
+                <p class="eyebrow">EDUCATION &amp; QUALIFICATIONS</p>
+                <h2>Latar belakang <span>pendidikan.</span></h2>
+            </div>
+
+            <div class="education-list">
+                <article class="education-item reveal">
+                    <div class="education-icon"><i class="bx bx-book-open"></i></div>
+                    <div class="education-content">
+                        <span class="education-level">2023-2026</span>
+                        <h3>Smp Nusantara Krian</h3>
+                        <p>Menempuh pendidikan dasar menengah sebagai fondasi untuk mengembangkan kemampuan akademik, kedisiplinan, dan rasa ingin tahu yang tinggi, Selain itu saya juga berpatisipasi dalam membuat suatu project robotika dan mempelajari sedikit demi sedikit seputar robotika.</p>
+                    </div>
+                    <span class="education-status">Lulus</span>
+                </article>
+
+                <article class="education-item reveal">
+                    <div class="education-icon"><i class="bx bx-code-alt"></i></div>
+                    <div class="education-content">
+                        <span class="education-level">2026 - present</span>
+                        <h3>SMK Krian 1</h3>
+                        <p>Program kejuruan terakreditasi A dengan kurikulum yang up-to-date dan fasilitas modern. Saya sangat memanfaatkan fasilitas tersebut untuk mengembangkan kemampuan teknis dan keterampilan profesional saya dengan mempelajari berbagai teknologi digital modern, algoritma, dan pemrograman.</p>
+                        <h4 class="education-subtitle">Relevant coursework &amp; subject</h4>
+                        <ul class="coursework-list">
+                            <li><i class="bx bx-code-alt"></i><span><small>01</small>Pemrograman Berorientasi Objek (OOP)</span></li>
+                            <li><i class="bx bx-globe"></i><span><small>02</small>Pemrograman Web & mobile</span></li>
+                            <li><i class="bx bx-palette"></i><span><small>03</small>Desain Pengalaman Pengguna (UI/UX)</span></li>
+                        </ul>
+                    </div>
+                    <span class="education-status">Saat ini</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <div class="section-heading reveal">
+                <p class="eyebrow">APA YANG SAYA LAKUKAN</p>
+                <h2>Keahlian yang saya <span>tawarkan.</span></h2>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="bx bx-code-alt"></i></div>
+                    <span class="service-number">01</span>
+                    <h3>Web Development</h3>
+                    <p>Membuat website modern, responsif, dan optimal di berbagai perangkat.</p>
+                    <a href="#contact" class="card-link">Pelajari lebih lanjut <i class="bx bx-right-arrow-alt"></i></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="bx bx-layout"></i></div>
+                    <span class="service-number">02</span>
+                    <h3>UI/UX Design</h3>
+                    <p>Merancang tampilan yang menarik dengan pengalaman pengguna yang intuitif.</p>
+                    <a href="#contact" class="card-link">Pelajari lebih lanjut <i class="bx bx-right-arrow-alt"></i></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon"><i class="bx bx-mobile-alt"></i></div>
+                    <span class="service-number">03</span>
+                    <h3>Responsive Design</h3>
+                    <p>Memastikan website tetap nyaman digunakan melalui desktop maupun smartphone.</p>
+                    <a href="#contact" class="card-link">Pelajari lebih lanjut <i class="bx bx-right-arrow-alt"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="portfolio section" id="portfolio">
+            <div class="section-heading portfolio-heading reveal">
+                <div>
+                    <p class="eyebrow">PORTFOLIO</p>
+                    <h2>Beberapa karya <span>terbaru.</span></h2>
+                </div>
+                <p class="heading-description">Kumpulan project yang saya buat selama belajar dan mengembangkan kemampuan.</p>
+            </div>
+
+            <div class="project-filters" role="group" aria-label="Filter proyek" aria-controls="portfolio-grid">
+                <button class="project-filter active" type="button" data-project-filter="all" aria-pressed="true">Semua</button>
+                <button class="project-filter" type="button" data-project-filter="programming" aria-pressed="false">Pemrograman</button>
+                <button class="project-filter" type="button" data-project-filter="environment" aria-pressed="false">Lingkungan</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                <article class="project-card project-large reveal" data-project-category="programming">
+                    <img src="project1.png" alt="Latihan Python tentang data diri di Jupyter Notebook" loading="lazy">
+                    <div class="project-overlay">
+                        <span>PEMROGRAMAN TERSTRUKTUR</span>
+                        <h3>Mempelajari dasar-dasar bahasa pemrograman python</h3>
+                        <a href="#project-details" class="project-detail-trigger" data-project="python" aria-label="Lihat detail project Python"><i class="bx bx-up-arrow-alt"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-project-category="programming">
+                    <img src="project2.png" alt="Program Java untuk menampilkan biodata dan nilai pelajaran" loading="lazy">
+                    <div class="project-overlay">
+                        <span>PEMBELAJARAN BERORIENTASI OBJEK</span>
+                        <h3>Memahami konsep pemrograman berorientasi objek</h3>
+                        <a href="#project-details" class="project-detail-trigger" data-project="oop" aria-label="Lihat detail project OOP"><i class="bx bx-up-arrow-alt"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-project-category="environment">
+                    <img src="project3.png" alt="Kegiatan menanam tanaman untuk lingkungan yang lebih baik" loading="lazy">
+                    <div class="project-overlay">
+                        <span>PPLG</span>
+                        <h3>Menanam tanaman untuk membuat lingkungan yang lebih baik</h3>
+                        <a href="#project-details" class="project-detail-trigger" data-project="pplg" aria-label="Lihat detail project PPLG"><i class="bx bx-up-arrow-alt"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="certificates section" id="certificates">
+            <div class="section-heading reveal">
+                <p class="eyebrow">SERTIFIKAT</p>
+                <h2>Sertifikat <span>yang saya peroleh.</span></h2>
+                <p class="heading-description">Berikut adalah sertifikat yang telah saya peroleh selama proses pembelajaran.</p>
+            </div>
+
+            <div class="certificates-grid">
+                <article class="certificate-card reveal">
+                    <img class="certificate-image" src="certificate-html.jpeg" alt="Sertifikat Introduction to HTML dari SoloLearn atas nama Alief Azfar Pratama" loading="lazy" decoding="async">
+                </article>
+                <article class="certificate-card reveal">
+                    <img class="certificate-image" src="certificate-css.jpeg" alt="Sertifikat Introduction to CSS dari SoloLearn atas nama Alief Azfar Pratama" loading="lazy" decoding="async">
+                </article>
+                <article class="certificate-card reveal">
+                    <img class="certificate-image" src="certificate-js.jpeg" alt="Sertifikat Introduction to JavaScript dari SoloLearn atas nama Alief Azfar Pratama" loading="lazy" decoding="async">
+                </article>
+            </div>
+        </section>
+
+        <div class="project-modal" id="project-details" aria-hidden="true">
+            <div class="project-modal-content" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+                <button class="project-modal-close" type="button" aria-label="Tutup detail project">
+                    <i class="bx bx-x"></i>
+                </button>
+                <p class="eyebrow" id="project-modal-category"></p>
+                <h2 id="project-modal-title"></h2>
+                <p class="project-modal-description" id="project-modal-description"></p>
+                <div class="project-modal-tools" id="project-modal-tools"></div>
+            </div>
+        </div>
+
+        <section class="contact-information section" aria-labelledby="contact-information-title">
+            <div class="section-heading reveal">
+                <p class="eyebrow">CONTACT INFORMATION</p>
+                <h2 id="contact-information-title">Mari tetap <span>terhubung.</span></h2>
+            </div>
+
+            <div class="contact-information-grid">
+                <a class="contact-information-item reveal" href="mailto:aliefazfar773@email.com">
+                    <i class="bx bx-envelope"></i>
+                    <span>
+                        <small>Email</small>
+                        <strong>aliefazfar773@email.com</strong>
+                    </span>
+                </a>
+
+                <div class="contact-information-item reveal">
+                    <i class="bx bx-map"></i>
+                    <span>
+                        <small>Lokasi</small>
+                        <strong>Sidoarjo, Jawa Timur</strong>
+                    </span>
+                </div>
+
+                <div class="contact-information-item reveal">
+                    <i class="bx bx-time-five"></i>
+                    <span>
+                        <small>Response time</small>
+                        <strong>Dalam 1 x 24 jam</strong>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-heading reveal">
+                <p class="eyebrow">HUBUNGI SAYA</p>
+                <h2>Mari mulai <span>berkolaborasi.</span></h2>
+            </div>
+
+            <form class="contact-form reveal" action="mailto:aliefazfar773@email.com" method="POST" enctype="text/plain">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="phone">Nomor Telepon</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+62 812 3456 7890">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="subject">Subjek</label>
+                        <input type="text" id="subject" name="subject" placeholder="Perihal pesan">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="7" placeholder="Tuliskan pesan Anda..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Kirim Pesan <i class="bx bx-send"></i>
+                </button>
+                <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <a href="#home" class="logo">Alief Azfar Pratama<span>.</span></a>
+            <p>© 2026 Alief Azfar Pratama. Dibuat dengan penuh semangat.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <h3>Navigation</h3>
+            <nav aria-label="Navigasi footer">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#education">Pendidikan</a>
+                <a href="#services">Keahlian</a>
+                <a href="#portfolio">Proyek</a>
+                <a href="#certificates">Sertifikat</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+        </div>
+
+        <div class="footer-socials">
+            <h3>Socials</h3>
+            <div>
+                <a href="https://www.instagram.com/aliptulip_2" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="https://www.tiktok.com/@tama.setengah.mat0" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
+                <a href="https://www.linkedin.com/in/alief-azfar-pratama-994066448" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            </div>
+        </div>
+
+        <a href="#home" class="back-top" aria-label="Kembali ke atas"><i class="bx bx-up-arrow-alt"></i></a>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
